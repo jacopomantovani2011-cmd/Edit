@@ -64,3 +64,15 @@ Stessa struttura della v3, con lo stile moto che va di più adesso su TikTok:
 ```bash
 python3 edit/render_v4.py out/edit_v4.mp4
 ```
+
+## Versione 5 – [`out/edit_v5.mp4`](out/edit_v5.mp4) – per ghosti_33
+Tagli a tempo su **ghosti_33 (ULTRA SLOWED + REVERB) – home4circus, 97 BPM**. Il video è **senza audio**: la canzone è protetta da copyright e va aggiunta su TikTok/CapCut, oppure:
+```bash
+python3 edit/render_v5.py out/edit_v5.mp4 --song ghosti_33.mp3 --offset 0
+```
+Tecniche prese dalle trascrizioni dei tutorial YouTube (CapCut / After Effects):
+- zoom + rotazione a keyframe su ogni clip con easing "flow" e motion blur
+- transizioni: rotazione/zoom, wipe con maschera sfumata, **transizione attraverso la ruota**, black flash
+- **contorno bianco (outline)** + shake + scale bounce solo sui colpi
+- speed ramp "hero" (lento sul colpo, poi accelera) su 3 clip
+- colore: saturazione +, sharpen, clarity, contrasto leggermente più basso, blu +, arancio −, gialli più profondi, vignetta
