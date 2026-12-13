@@ -1,0 +1,53 @@
+# Full-length video. Run:  python make_video.py --config config.yaml
+topic: "What if you could stop time?"
+language: en             # en | it
+target_minutes: 35
+channel_name: "THE MAYBE MACHINE"   # your channel name (shown as watermark)
+
+script:
+  provider: anthropic    # anthropic (needs ANTHROPIC_API_KEY in .env) | file
+  model: claude-opus-5-5
+  effort: high
+  review_pass: true      # second pass: pacing, repetitions, short sentences for the voice
+  words_per_minute: 150
+
+voice:
+  provider: edge         # edge = free (Microsoft neural voices)
+                         # elevenlabs = ELEVENLABS_API_KEY in .env (best for long videos)
+                         # openai = OPENAI_API_KEY in .env
+  edge_voice: en-US-AndrewMultilingualNeural   # Italian: it-IT-DiegoNeural / it-IT-GiuseppeMultilingualNeural
+  edge_rate: "-10%"
+  elevenlabs_voice_id: JBFqnCBsd6RMkjVDRZzb
+  clip_lufs: -14
+  scene_gap: 0.30
+
+visual_mode: stickman    # stickman (animated in code, free) | ai_images (OPENAI_API_KEY)
+ai_images:
+  provider: openai       # openai | placeholder (offline test of the Ken Burns path)
+  model: gpt-image-1
+  seconds_per_image: 8
+
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+  crf: 20
+  preset: veryfast       # slower presets = smaller file, longer render
+  show_captions: true
+
+music:
+  file: null             # path to your own royalty-free track, or null for the built-in original bed
+  level_db: -25          # music level (LUFS) before ducking
+  duck_db: 8             # extra dB of ducking while the voice speaks
+
+loudness_lufs: -14       # final mix, YouTube reference loudness
+
+style:                   # fixed palette used by every scene and the thumbnail
+  bg_top: "#141A3A"
+  bg_bottom: "#2A1B4D"
+  accent: "#FFD23F"
+  accent2: "#FF5D73"
+  accent3: "#3DDC97"
+  ink: "#F7F7FB"
+  shadow: "#0B0E22"
+  ice: "#8FE3FF"

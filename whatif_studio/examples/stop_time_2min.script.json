@@ -1,0 +1,287 @@
+{
+  "_note": "Hand-written 2-minute test script in the exact format Phase 1 produces with the Anthropic API.",
+  "topic": "What if you could stop time?",
+  "title_variants": [
+    "What If You Could Stop Time? (You'd Last 4 Minutes)",
+    "Stopping Time Would Make You Blind - Here's Why",
+    "You Froze the World. Now You Can't Breathe."
+  ],
+  "description_seo": "What if you could stop time? It sounds like the ultimate superpower, but real physics says the first few minutes would be terrifying. Frozen light means instant blindness, frozen air means total silence, and every breath becomes a fight against air that will not move.\n\nIn this video we follow the first moments after time stops, using real science: the speed of light, how sound travels, how long the brain lasts without oxygen, and what happens to a planet that spins at about 1,670 km/h. Then comes the twist: how would you know time hasn't stopped already?",
+  "tags": [
+    "what if",
+    "stop time",
+    "what if you could stop time",
+    "time stop",
+    "physics explained",
+    "science explained",
+    "speed of light",
+    "superpowers science",
+    "hypothetical scenarios",
+    "stick figure animation",
+    "what would happen if",
+    "time freeze",
+    "science what if",
+    "educational video",
+    "the maybe machine"
+  ],
+  "thumbnail_text": "YOU'D GO BLIND",
+  "thumbnail_expression": "shock",
+  "thumbnail_prop": "clock",
+  "chapters": [
+    {
+      "title": "The Instant",
+      "kind": "hook",
+      "scenes": [
+        {
+          "narration": "It's nine forty-one on a Tuesday morning. You snap your fingers, and the whole world just stops.",
+          "visual_description": "A wall clock frozen at 9:41 in a quiet city street",
+          "on_screen_text": null,
+          "visual": {
+            "template": "clock",
+            "mode": "frozen",
+            "text": "09:41:00",
+            "label": "TUESDAY MORNING"
+          },
+          "sfx": "freeze"
+        },
+        {
+          "narration": "A pigeon hangs in mid-air. Spilled coffee floats like glass. Nobody blinks.",
+          "visual_description": "A crowd of people frozen mid-step, one person looking around in shock",
+          "on_screen_text": null,
+          "visual": {
+            "template": "crowd",
+            "count": 22,
+            "mode": "frozen",
+            "pose": "shock",
+            "expression": "shock",
+            "label": "EVERYONE FROZEN"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "You are the only thing in the universe that still moves. So here's the question. Would you survive the next five minutes?",
+          "visual_description": "A lone figure standing in a frozen world, looking up at a giant question mark",
+          "on_screen_text": null,
+          "visual": {
+            "template": "question",
+            "text": "SURVIVE 5 MINUTES?",
+            "pose": "think",
+            "expression": "worried"
+          },
+          "sfx": "riser"
+        }
+      ]
+    },
+    {
+      "title": "The Rules",
+      "kind": "rules",
+      "scenes": [
+        {
+          "narration": "First, the rules. You can move, think, and touch things. Everything else is locked in place.",
+          "visual_description": "A rulebook with check marks and crosses",
+          "on_screen_text": null,
+          "visual": {
+            "template": "checklist",
+            "label": "THE RULES",
+            "items": [
+              {
+                "label": "YOU CAN MOVE",
+                "value": null,
+                "ok": true
+              },
+              {
+                "label": "YOU CAN THINK",
+                "value": null,
+                "ok": true
+              },
+              {
+                "label": "THE WORLD MOVES",
+                "value": null,
+                "ok": false
+              }
+            ]
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "And that includes light. Normally, light races at almost three hundred thousand kilometers every second.",
+          "visual_description": "A beam of light streaking across space",
+          "on_screen_text": null,
+          "visual": {
+            "template": "counter",
+            "number_from": 0,
+            "number_to": 299792,
+            "suffix": " KM/S",
+            "label": "SPEED OF LIGHT",
+            "expression": "shock"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "Frozen light never reaches your eyes. So the instant time stops, you go completely blind.",
+          "visual_description": "A person in sudden darkness, eyes wide, a light bulb going dim",
+          "on_screen_text": "TOTAL DARKNESS",
+          "visual": {
+            "template": "hero",
+            "pose": "shock",
+            "expression": "shock",
+            "prop": "lightbulb",
+            "label": "NO LIGHT REACHES YOU"
+          },
+          "sfx": "boom"
+        },
+        {
+          "narration": "Sound needs moving air. Frozen air carries nothing, so the silence is total.",
+          "visual_description": "Sound waves frozen in mid-air around a silent city",
+          "on_screen_text": null,
+          "visual": {
+            "template": "chain",
+            "steps": [
+              "AIR STOPS",
+              "NO SOUND WAVES",
+              "TOTAL SILENCE"
+            ]
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "Blind and deaf is bad enough. But the real problem is hiding in your next breath.",
+          "visual_description": "Close-up of a person about to take a deep breath",
+          "on_screen_text": null,
+          "visual": {
+            "template": "kinetic",
+            "text": "THE NEXT BREATH"
+          },
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "title": "The Dark Side",
+      "kind": "dark",
+      "scenes": [
+        {
+          "narration": "To breathe, your lungs have to pull air in. But frozen air molecules won't budge.",
+          "visual_description": "A person straining to inhale, surrounded by frozen air particles",
+          "on_screen_text": "CAN'T INHALE",
+          "visual": {
+            "template": "hero",
+            "pose": "shock",
+            "expression": "worried",
+            "prop": "none",
+            "label": "THE AIR WON'T MOVE"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "It's like trying to breathe through a wall. All you have is the air already inside you.",
+          "visual_description": "A stick figure pressed against an invisible wall of air",
+          "on_screen_text": null,
+          "visual": {
+            "template": "kinetic",
+            "text": "BREATHING THROUGH A WALL"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "Without fresh oxygen, brain damage can begin after about four minutes.",
+          "visual_description": "A countdown timeline toward four minutes",
+          "on_screen_text": null,
+          "visual": {
+            "template": "timeline",
+            "marks": [
+              "0 MIN",
+              "1 MIN",
+              "2 MIN",
+              "4 MIN",
+              "6 MIN"
+            ],
+            "active": 3,
+            "label": "NO OXYGEN"
+          },
+          "sfx": "tick"
+        },
+        {
+          "narration": "So the greatest power on Earth comes with a timer. Meanwhile, the planet itself is doing something even stranger.",
+          "visual_description": "A stopwatch counting down next to a frozen planet",
+          "on_screen_text": null,
+          "visual": {
+            "template": "clock",
+            "mode": "fast",
+            "text": "03:59",
+            "label": "YOUR TIMER"
+          },
+          "sfx": "none"
+        }
+      ]
+    },
+    {
+      "title": "The Twist",
+      "kind": "cosmic",
+      "scenes": [
+        {
+          "narration": "Right now, Earth spins at about sixteen hundred and seventy kilometers per hour at the equator. And it circles the Sun at about thirty kilometers per second.",
+          "visual_description": "Planet Earth spinning and orbiting the Sun",
+          "on_screen_text": null,
+          "visual": {
+            "template": "planet",
+            "effect": "spin",
+            "label": "30 KM EVERY SECOND",
+            "prop": "sun"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "Stop time, and all of that simply pauses. No crash. No shockwave. Just a planet on hold.",
+          "visual_description": "Earth covered in a thin layer of frost, perfectly still",
+          "on_screen_text": null,
+          "visual": {
+            "template": "planet",
+            "effect": "freeze",
+            "label": "PLANET ON HOLD"
+          },
+          "sfx": "freeze"
+        },
+        {
+          "narration": "Which brings us to the twist. If time stopped for everyone, including you, nobody would ever feel it.",
+          "visual_description": "Everyone on Earth frozen together, unaware",
+          "on_screen_text": null,
+          "visual": {
+            "template": "crowd",
+            "count": 30,
+            "mode": "frozen",
+            "pose": "frozen",
+            "expression": "neutral",
+            "label": "NOBODY NOTICES"
+          },
+          "sfx": "none"
+        },
+        {
+          "narration": "No clock would show the gap. So how would you know it hasn't already happened a hundred times today?",
+          "visual_description": "A clock and a giant question mark floating in space",
+          "on_screen_text": null,
+          "visual": {
+            "template": "question",
+            "text": "HAS IT ALREADY HAPPENED?",
+            "pose": "shock",
+            "expression": "shock"
+          },
+          "sfx": "riser"
+        },
+        {
+          "narration": "Tell me in the comments. What would you do with your first frozen minute?",
+          "visual_description": "A friendly stick figure waving goodbye",
+          "on_screen_text": null,
+          "visual": {
+            "template": "hero",
+            "pose": "wave",
+            "expression": "happy",
+            "prop": "question",
+            "label": "COMMENT BELOW"
+          },
+          "sfx": "ding"
+        }
+      ]
+    }
+  ]
+}

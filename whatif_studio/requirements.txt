@@ -1,0 +1,9 @@
+anthropic>=2.20
+edge-tts>=7.0
+pycairo>=1.26
+Pillow>=10.0
+numpy>=1.26
+scipy>=1.11
+pyloudnorm>=0.1.1
+PyYAML>=6.0
+requests>=2.31

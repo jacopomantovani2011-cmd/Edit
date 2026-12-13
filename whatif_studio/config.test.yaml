@@ -1,0 +1,14 @@
+# 2-minute test run. Uses the hand-written script in examples/ so it works without an
+# Anthropic key. To test the AI script writer instead, set script.provider: anthropic.
+topic: "What if you could stop time?"
+language: en
+target_minutes: 2
+channel_name: "THE MAYBE MACHINE"
+project_dir: projects/test-stop-time-2m
+
+script:
+  provider: file
+  file: examples/stop_time_2min.script.json
+
+voice: edge              # edge (free) | elevenlabs | openai
+visual_mode: stickman    # stickman | ai_images

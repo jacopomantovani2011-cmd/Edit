@@ -76,3 +76,12 @@ Tecniche prese dalle trascrizioni dei tutorial YouTube (CapCut / After Effects):
 - **contorno bianco (outline)** + shake + scale bounce solo sui colpi
 - speed ramp "hero" (lento sul colpo, poi accelera) su 3 clip
 - colore: saturazione +, sharpen, clarity, contrasto leggermente più basso, blu +, arancio −, gialli più profondi, vignetta
+
+---
+
+# What-If Studio (long YouTube explainers)
+
+A separate project lives in [`whatif_studio/`](whatif_studio/README.md). It is a pipeline that generates 30–40 minute
+"What if…?" videos with stick-figure animation, voice, music, subtitles and a YouTube package.
+Run it with `python make_video.py --config config.yaml`.
+2-minute test: [`whatif_studio/samples/stop-time-2min/video.mp4`](whatif_studio/samples/stop-time-2min/video.mp4)
